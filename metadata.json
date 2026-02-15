@@ -1,0 +1,5 @@
+{
+  "name": "PYC Foods Laptop Workflow Automator",
+  "description": "A professional tool for generating and managing the PYC Foods Corporation automated laptop request workflow using Google Apps Script and custom HTML templates.",
+  "requestFramePermissions": []
+}
